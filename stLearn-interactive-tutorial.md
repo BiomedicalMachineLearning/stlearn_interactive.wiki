@@ -47,7 +47,9 @@ It also generates the initial result of Pseudotime analysis (PAGA method).
 ## Step 4:
 
 We provided 3 components of the Pseudotimespace analysis in this step.
+
 The first one is the mapping of the pseudotimespace value in the Spatial Transcriptomics tissue.
+
 Parameters:
 - Specify the root cluster
 - Spot index as the root spot
@@ -58,9 +60,20 @@ Parameters:
 ![PTS result_1](https://github.com/BiomedicalMachineLearning/stlearn_interactive/blob/master/img/PTS_1.png)
 
 The second component is the local analysis for PTS.
+
 Parameters:
 - Choose which cluster to run the analysis. This cluster has to be more than one sub-clusters (spatially distributed).
 - You can choose the weight to balance between gene expression and spatial relationship.
 - Inverse or reverse the pseudotimespace value.
 - Spot alpha and tissue alpha are the opacity option.
 
+![PTS local](https://github.com/BiomedicalMachineLearning/stlearn_interactive/blob/master/img/PTS_local.png)
+
+The final component is the global analysis for PTS.
+
+Parameters:
+- Choose a set of clusters to run the global analysis. With this current algorithm, we recommend choosing a pair of clusters.
+- You can choose the weight to balance between gene expression and spatial relationship.
+- Spot alpha and tissue alpha are the opacity option.
+
+![PTS global](https://github.com/BiomedicalMachineLearning/stlearn_interactive/blob/master/img/PTS_global.png)
