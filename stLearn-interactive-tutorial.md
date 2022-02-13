@@ -24,5 +24,5 @@ Run the stlearn interactive app:
 
 ## Step 4: Tutorial
 
-- [Tutorial - stLearn Interactive](https://github.com/BiomedicalMachineLearning/stlearn_interactive/blob/brad_dev/docs/stlearn_interactive_tutorial.pdf)
+- [Tutorial - stLearn Interactive](https://github.com/BiomedicalMachineLearning/stlearn_interactive/blob/master/docs/stlearn_interactive_tutorial.pdf)
 
